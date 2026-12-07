@@ -95,15 +95,6 @@ The encoder and an attentive probe are fine-tuned end to end. The checkpoint wit
 
 ## Citation
 
-```bibtex
-@article{lin2026urojepa,
-  title  = {A Self-supervised Three-dimensional Computed Tomography Foundation Model for Predicting
-            Urosepsis, Difficult Ureteral Access, and Spontaneous Stone Passage: A Multicenter Study},
-  author = {Lin, Yunqiao and Wang, Zheyuan and Chen, Jianhui and others},
-  year   = {2026}
-}
-```
-
 Please also cite V-JEPA 2.1 ([arXiv:2603.14482](https://arxiv.org/abs/2603.14482)) and V-JEPA 2 ([arXiv:2506.09985](https://arxiv.org/abs/2506.09985)).
 
 ## License
