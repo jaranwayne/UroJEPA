@@ -95,7 +95,7 @@ The encoder and an attentive probe are fine-tuned end to end. The checkpoint wit
 
 ## Citation
 
-Please also cite V-JEPA 2.1 ([arXiv:2603.14482](https://arxiv.org/abs/2603.14482)) and V-JEPA 2 ([arXiv:2506.09985](https://arxiv.org/abs/2506.09985)).
+Please cite V-JEPA 2.1 ([arXiv:2603.14482](https://arxiv.org/abs/2603.14482)) and V-JEPA 2 ([arXiv:2506.09985](https://arxiv.org/abs/2506.09985)).
 
 ## License
 
